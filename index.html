@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Evandro — Desenvolvedor De Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Lora:ital,wght@0,400;1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">ECG</div>
+    <ul class="nav-links">
+      <li><a href="#sobre" data-text="Sobre">Sobre</a></li>
+      <li><a href="#stack" data-text="Stack">Stack</a></li>
+      <li><a href="#projetos" data-text="Projetos">Projetos</a></li>
+      <li><a href="#contato" data-text="Contato">Contato</a></li>
+    </ul>
+    <div class="nav-indicator">
+      <span class="blink">●</span> Disponível para projetos
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">EVANDRO</div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="mono">[ Luanda, Angola ]</span>
+        <span class="divider">—</span>
+        <span class="mono">Dev & Telecom</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line" data-delay="0">Construo</span>
+        <span class="line italic" data-delay="100">soluções</span>
+        <span class="line" data-delay="200">digitais</span>
+        <span class="line accent" data-delay="300">para Angola.</span>
+      </h1>
+      <p class="hero-sub">
+        Estudante de Informática no ITEL · Full-Stack Developer ·<br>
+        Fundador da <em>Yetu Coders</em>
+      </p>
+      <div class="hero-cta">
+        <a href="#projetos" class="btn-primary">Ver Projetos</a>
+        <a href="#contato" class="btn-ghost">Falar comigo →</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span class="mono">scroll</span>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre section" id="sobre">
+    <div class="container">
+      <div class="section-tag mono">[ 01 — Sobre ]</div>
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <h2>Quem sou eu?</h2>
+          <p>
+            Sou Evandro, um desenvolvedor apaixonado por tecnologia e estudante de 
+            Informática no <strong>ITEL — Instituto de Telecomunicações de Luanda</strong>.
+            Combino conhecimentos de redes e desenvolvimento de software 
+            para criar soluções que fazem sentido no contexto angolano.
+          </p>
+          <p>
+            Fundei a <strong>Yetu Coders</strong>, uma startup focada em soluções tecnológicas 
+            para Angola. Acredito que a tecnologia feita localmente, que entende a realidade 
+            local, tem um impacto muito maior.
+          </p>
+          <p>
+            Quando não estou codando ou estudando redes, estou a jogar futebol, treinar 
+            em casa ou a acompanhar o Messi, Vinicius e Lamine Yamal nos campos.
+          </p>
+        </div>
+        <div class="sobre-aside">
+          <div class="info-card">
+            <div class="info-item">
+              <span class="mono label">Localização</span>
+              <span>Luanda, Angola </span>
+            </div>
+            <div class="info-item">
+              <span class="mono label">Instituição</span>
+              <span>ITEL</span>
+            </div>
+            <div class="info-item">
+              <span class="mono label">Curso</span>
+              <span>Informática</span>
+            </div>
+            <div class="info-item">
+              <span class="mono label">Startup</span>
+              <span>Yetu Coders</span>
+            </div>
+            <div class="info-item">
+              <span class="mono label">OS</span>
+              <span>Ubuntu Linux (macOS style)</span>
+            </div>
+            <div class="info-item">
+              <span class="mono label">Interesses</span>
+              <span>Dev · Redes · Futebol · Gaming</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section class="stack section" id="stack">
+    <div class="container">
+      <div class="section-tag mono">[ 02 — Stack ]</div>
+      <h2>Tecnologias que uso</h2>
+
+      <div class="stack-groups">
+
+        <div class="stack-group">
+          <h3 class="mono">// Frontend</h3>
+          <div class="tags">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <h3 class="mono">// Backend</h3>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">PHP</span>
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <h3 class="mono">// Base de Dados</h3>
+          <div class="tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Prisma</span>
+            <span class="tag">Sequelize</span>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <h3 class="mono">// Redes & Telecom</h3>
+          <div class="tags">
+            <span class="tag">OSPF</span>
+            <span class="tag">Cisco IOS</span>
+            <span class="tag">EVE-NG</span>
+            <span class="tag">Packet Tracer</span>
+            <span class="tag">HSRP</span>
+            <span class="tag">STP</span>
+            <span class="tag">ACLs</span>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <h3 class="mono">// Ferramentas</h3>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">Linux/Ubuntu</span>
+            <span class="tag">Insomnia</span>
+            <span class="tag">Composer</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="projetos section" id="projetos">
+    <div class="container">
+      <div class="section-tag mono">[ 03 — Projetos ]</div>
+      <h2>O que estou construindo</h2>
+
+      <div class="projetos-grid">
+
+        <article class="projeto-card featured" data-index="01">
+          <div class="card-num mono">01</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span>Laravel</span><span>MySQL</span><span>PHP</span>
+            </div>
+            <h3>HomeFinder Angola</h3>
+            <p>
+              Plataforma imobiliária desenvolvida em Laravel para o mercado angolano. 
+              Permite pesquisa e listagem de imóveis, com painel administrativo completo 
+              e design adaptado ao contexto local.
+            </p>
+            <div class="card-footer">
+              <span class="status active">● Em desenvolvimento</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="projeto-card" data-index="02">
+          <div class="card-num mono">02</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span>Node.js</span><span>React</span><span>PostgreSQL</span>
+            </div>
+            <h3>Ekwenya Yetu</h3>
+            <p>
+              Plataforma educacional angolana com foco em conteúdos locais e acessibilidade.
+              Backend em Node.js com Prisma e frontend em React.
+            </p>
+            <div class="card-footer">
+              <span class="status active">● Em desenvolvimento</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="projeto-card" data-index="03">
+          <div class="card-num mono">03</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span>EVE-NG</span><span>Cisco</span><span>OSPF</span>
+            </div>
+            <h3>Lab SEAC — Redes Triangulares</h3>
+            <p>
+              Configuração de topologia triangular com OSPF, ACLs e roteadores Cisco 
+              em ambiente EVE-NG para a disciplina de SEAC no ITEL.
+            </p>
+            <div class="card-footer">
+              <span class="status done">✓ Concluído</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="projeto-card" data-index="04">
+          <div class="card-num mono">04</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span>Node.js</span><span>Sequelize</span><span>MySQL</span>
+            </div>
+            <h3>REST API — NodeJs-main</h3>
+            <p>
+              API REST robusta construída com Node.js e Sequelize, com autenticação, 
+              controllers modulares e integração com base de dados MySQL.
+            </p>
+            <div class="card-footer">
+              <span class="status done">✓ Concluído</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="projeto-card" data-index="05">
+          <div class="card-num mono">05</div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <h3>Portfólio Pessoal</h3>
+            <p>
+              Site pessoal com estética terrosa (terracota, âmbar, creme). Design 
+              intencional que foge dos padrões genéricos — feito à minha imagem.
+            </p>
+            <div class="card-footer">
+              <span class="status active">● Este site</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato section" id="contato">
+    <div class="container">
+      <div class="section-tag mono">[ 04 — Contato ]</div>
+      <div class="contato-inner">
+        <h2>Vamos construir<br><em>algo juntos?</em></h2>
+        <p>
+          Se tens um projeto, ideia ou queres apenas trocar conhecimentos — 
+          estou disponível. Prefiro soluções que fazem sentido para Angola.
+        </p>
+        <div class="contato-links">
+          <a href="mailto:evandrocardosogomes16@gmail.com" class="contato-link">
+            <span class="mono">01</span>
+            <span>E-mail</span>
+            <span class="arrow">↗</span>
+          </a>
+          <a href="https://github.com/evandrogomes007" target="_blank" class="contato-link">
+            <span class="mono">02</span>
+            <span>GitHub</span>
+            <span class="arrow">↗</span>
+          </a>
+          <a href="https://www.linkedin.com/in/evandro-gomes-4b2313417/
+          " target="_blank" class="contato-link">
+            <span class="mono">03</span>
+            <span>LinkedIn</span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="mono">© 2025 Evandro — Luanda, Angola</span>
+      <span class="mono">Feito com <span class="accent-text">♥</span> em Ubuntu Linux</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
